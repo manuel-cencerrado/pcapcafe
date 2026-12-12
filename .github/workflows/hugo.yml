@@ -52,7 +52,9 @@ jobs:
 
       - name: Compilar el sitio con Hugo
         run: |
-          hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+          BASE_URL="${{ steps.pages.outputs.base_url }}"
+          # Pages puede devolver http:// si "Enforce HTTPS" esta desactivado
+          hugo --gc --minify --baseURL "${BASE_URL/#http:\/\//https://}/"
 
       - name: Subir el sitio compilado como artifact
         uses: actions/upload-pages-artifact@v3
