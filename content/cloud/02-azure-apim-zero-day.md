@@ -1,7 +1,7 @@
 ---
 title: "Azure API Management: parchear no bastaba, hay que rotar secretos"
 date: 2026-12-12T11:00:00+01:00
-draft: false
+draft: true
 tags: ["cloud", "azure", "vulnerabilidades", "identidad"]
 summary: "Un fallo crítico en Azure API Management (CVE-2026-139934) se explotó antes de que Microsoft lo corrigiera. El arreglo ya está aplicado, pero los secretos robados siguen sirviendo."
 ---

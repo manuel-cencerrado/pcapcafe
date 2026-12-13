@@ -1,7 +1,7 @@
 ---
 title: "NemesIIS: un parche entre 1.329 que no podía esperar"
 date: 2026-12-12T09:00:00+01:00
-draft: false
+draft: true
 tags: ["ciberseguridad", "windows", "vulnerabilidades", "patch-tuesday"]
 summary: "Microsoft publicó un récord de 1.329 correcciones. Una de ellas, en ASP.NET sobre IIS, se empezó a explotar al día siguiente."
 ---

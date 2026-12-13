@@ -1,7 +1,7 @@
 ---
 title: "HashiCorp apaga HCP Terraform tras una intrusión"
 date: 2026-12-12T10:00:00+01:00
-draft: false
+draft: true
 tags: ["cloud", "terraform", "devsecops", "cadena-de-suministro"]
 summary: "Primero fue el sistema de integración continua y cuatro días después el servicio en la nube. HCP Terraform sigue caído y algunos clientes se han visto afectados."
 ---
